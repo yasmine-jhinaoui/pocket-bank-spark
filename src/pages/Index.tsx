@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { Shield, CreditCard, Smartphone, Users, ArrowRight, CheckCircle } from "lucide-react";
+import { Shield, CreditCard, Smartphone, Users, ArrowRight, CheckCircle, Presentation } from "lucide-react";
 import { Link } from "react-router-dom";
 import bankingHero from "@/assets/banking-hero.jpg";
 
@@ -29,9 +29,12 @@ const Index = () => {
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </Button>
                 </Link>
-                <Button variant="outline" size="lg" className="w-full sm:w-auto border-primary-glow text-primary-foreground hover:bg-primary-glow/10">
-                  Learn More
-                </Button>
+                <Link to="/presentation">
+                  <Button variant="outline" size="lg" className="w-full sm:w-auto border-primary-glow text-primary-foreground hover:bg-primary-glow/10">
+                    <Presentation className="mr-2 h-5 w-5" />
+                    View Presentation
+                  </Button>
+                </Link>
               </div>
             </div>
             <div className="relative">
